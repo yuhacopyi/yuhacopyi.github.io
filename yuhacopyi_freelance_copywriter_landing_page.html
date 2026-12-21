@@ -1,0 +1,1536 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>yuhacopyi — Freelance Copywriter | Yuhanidz N. Iftihamah</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            maroon: {
+              DEFAULT: '#6B1D26',
+              hover: '#50151C',
+              light: '#8A2D38',
+              soft: '#F5E8EA'
+            },
+            cream: {
+              DEFAULT: '#FAF5EE',
+              surface: '#F3EBE0',
+              card: '#FFFDF9'
+            },
+            charcoal: '#2C2623',
+            muted: '#635852'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF5EE;
+      color: #2C2623;
+      font-family: 'Inter', sans-serif;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    /* Custom subtle scrollbar for modal raw copy reader */
+    .copy-scroll::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .copy-scroll::-webkit-scrollbar-track {
+      background: #F3EBE0;
+      border-radius: 9999px;
+    }
+    .copy-scroll::-webkit-scrollbar-thumb {
+      background: #C9B9AD;
+      border-radius: 9999px;
+    }
+    .copy-scroll::-webkit-scrollbar-thumb:hover {
+      background: #6B1D26;
+    }
+    /* Preserve verbatim whitespace & line breaks cleanly */
+    .raw-copy-block {
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-family: 'Inter', sans-serif;
+      line-height: 1.7;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-maroon selection:text-cream">
+
+  <!-- ==================== STICKY NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 w-full bg-cream/95 backdrop-blur-md border-b border-maroon/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Brand Logo -->
+      <a href="#about" class="inline-flex items-center gap-2 font-display font-extrabold text-xl tracking-tight text-maroon hover:text-maroon-hover transition-colors">
+        <span class="w-8 h-8 rounded-lg bg-maroon text-cream flex items-center justify-center text-sm font-bold shadow-sm">y.</span>
+        <span>yuhacopyi</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-charcoal/80">
+        <a href="#about" class="hover:text-maroon transition-colors">About</a>
+        <a href="#services" class="hover:text-maroon transition-colors">Services</a>
+        <a href="#why" class="hover:text-maroon transition-colors">Kenapa yuhacopyi?</a>
+        <a href="#process" class="hover:text-maroon transition-colors">Proses</a>
+        <a href="#portfolio" class="hover:text-maroon transition-colors font-semibold text-maroon">Portfolio</a>
+        <a href="#contact" class="px-4 py-2 rounded-full bg-maroon text-cream hover:bg-maroon-hover transition-all shadow-sm font-semibold">
+          Ngobrol Yuk
+        </a>
+      </nav>
+
+      <!-- Mobile Hamburger Button -->
+      <button id="mobileMenuBtn" type="button" aria-label="Buka menu navigasi" class="md:hidden p-2 rounded-xl text-charcoal hover:bg-cream-surface transition-colors">
+        <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+        <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-cream-card border-b border-maroon/10 px-4 pt-2 pb-5 shadow-md">
+      <div class="flex flex-col space-y-2 text-sm font-medium">
+        <a href="#about" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-cream-surface text-charcoal">About</a>
+        <a href="#services" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-cream-surface text-charcoal">Services &amp; Pricelist</a>
+        <a href="#why" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-cream-surface text-charcoal">Kenapa yuhacopyi?</a>
+        <a href="#process" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-cream-surface text-charcoal">Proses Kerjaku</a>
+        <a href="#portfolio" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-cream-surface text-maroon font-semibold">Portfolio (10 Karya Asli)</a>
+        <a href="#contact" class="mobile-link mt-2 px-4 py-3 rounded-xl bg-maroon text-cream text-center font-semibold hover:bg-maroon-hover">
+          Mari Mengobrol Tentang Copy-mu
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO / ABOUT SECTION ==================== -->
+    <section id="about" class="pt-12 pb-16 sm:pt-20 sm:pb-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Text Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-maroon-soft text-maroon text-xs sm:text-sm font-semibold">
+            <span class="w-2 h-2 rounded-full bg-maroon"></span>
+            6 Tahun Pengalaman • Fokus Membantu UMKM
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-charcoal leading-[1.15]">
+            Freelance Copywriter — <br class="hidden sm:block" />
+            <span class="text-maroon">Haaaai, Aku Yuhanidz N. Iftihamah</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-muted leading-relaxed max-w-2xl">
+            Berbekal pengalamanku selama <strong>6 tahun</strong> bekerja sebagai copywriter dan digital marketer, aku membantu UMKM merangkai kata yang nggak kaku, mudah dipahami, dan bikin audiens yakin untuk memilih produkmu.
+          </p>
+
+          <p class="text-sm sm:text-base text-muted leading-relaxed max-w-2xl">
+            Mulai dari copywriting untuk <strong>branding &amp; marketplace</strong>, <strong>social media</strong>, sampai <strong>Meta Ads &amp; WhatsApp CS</strong>—semuanya disusun sesuai gaya bahasa pembelimu.
+          </p>
+
+          <!-- CTAs -->
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#portfolio" class="inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-maroon text-cream font-semibold text-sm sm:text-base hover:bg-maroon-hover transition-all shadow-sm">
+              Intip 10 Portfolio Asli
+            </a>
+            <a href="#services" class="inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-cream-card text-charcoal border border-maroon/20 font-semibold text-sm sm:text-base hover:bg-cream-surface transition-all">
+              Lihat Layanan &amp; Harga
+            </a>
+          </div>
+
+          <!-- Quick Facts -->
+          <div class="pt-4 flex flex-wrap gap-6 text-sm text-muted border-t border-maroon/10">
+            <div>
+              <span class="block font-display font-bold text-xl text-maroon">6+ Thn</span>
+              Pengalaman sejak 2020
+            </div>
+            <div>
+              <span class="block font-display font-bold text-xl text-maroon">100%</span>
+              Fokus ke UMKM &amp; Kreator
+            </div>
+            <div>
+              <span class="block font-display font-bold text-xl text-maroon">10 Karya</span>
+              Raw Copy Siap Dibaca
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo Placeholder Card -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-sm">
+            <!-- Decorative warm cream offset frame -->
+            <div class="absolute -inset-3 rounded-3xl bg-cream-surface border border-maroon/10 -rotate-2"></div>
+            <div class="relative rounded-3xl overflow-hidden bg-cream-card border border-maroon/15 shadow-lg">
+              <!-- GANTI URL src DI BAWAH INI DENGAN FOTO ASLI KAMU -->
+              <img
+                src="https://placehold.co/600x720/F3EBE0/6B1D26?text=Foto+Yuhanidz%0A(Ganti+src+di+index.html)"
+                onerror="this.src='https://placehold.co/600x720/F3EBE0/6B1D26?text=Yuhanidz+N.+Iftihamah'"
+                alt="Yuhanidz N. Iftihamah - Freelance Copywriter yuhacopyi"
+                class="w-full h-auto aspect-[5/6] object-cover"
+              />
+              <div class="p-4 sm:p-5 bg-cream-card border-t border-maroon/10">
+                <p class="font-display font-bold text-charcoal text-base">Yuhanidz N. Iftihamah</p>
+                <p class="text-xs sm:text-sm text-muted">Copywriter &amp; Digital Marketer • Purbalingga, Jawa Tengah</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES & PRICELIST SECTION ==================== -->
+    <section id="services" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-cream-surface border-y border-maroon/10">
+      <div class="max-w-6xl mx-auto">
+        <div class="max-w-2xl mb-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-maroon">Layanan &amp; Harga</span>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-charcoal">
+            Services &amp; Pricelist
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-muted">
+            Klik layanan mana saja di bawah ini untuk langsung memilihnya di form <strong>Quick Brief WhatsApp</strong>.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- 01 Branding -->
+          <div class="rounded-3xl bg-cream-card border border-maroon/10 p-6 sm:p-7 shadow-sm flex flex-col">
+            <div class="flex items-center justify-between mb-5">
+              <span class="px-3 py-1 rounded-full bg-maroon-soft text-maroon text-xs font-bold">01</span>
+              <span class="text-xs font-medium text-muted">Branding</span>
+            </div>
+            <h3 class="text-xl font-bold text-charcoal mb-5">Copywriting for Branding</h3>
+
+            <div class="space-y-3 flex-1">
+              <button type="button" data-service="Marketplace (judul SEO & deskripsi produk) — Mulai dari Rp 60.000" class="service-btn w-full text-left p-3.5 rounded-2xl bg-cream border border-maroon/10 hover:border-maroon hover:bg-maroon-soft/40 transition-all group">
+                <p class="text-sm font-semibold text-charcoal group-hover:text-maroon">Marketplace (judul SEO &amp; deskripsi produk)</p>
+                <p class="text-xs font-bold text-maroon mt-1">Mulai dari Rp 60.000</p>
+              </button>
+
+              <button type="button" data-service="Tagline produk — Mulai dari Rp 100.000" class="service-btn w-full text-left p-3.5 rounded-2xl bg-cream border border-maroon/10 hover:border-maroon hover:bg-maroon-soft/40 transition-all group">
+                <p class="text-sm font-semibold text-charcoal group-hover:text-maroon">Tagline produk</p>
+                <p class="text-xs font-bold text-maroon mt-1">Mulai dari Rp 100.000</p>
+              </button>
+
+              <button type="button" data-service="Email marketing (satuan / series) — Mulai dari Rp 100.000" class="service-btn w-full text-left p-3.5 rounded-2xl bg-cream border border-maroon/10 hover:border-maroon hover:bg-maroon-soft/40 transition-all group">
+                <p class="text-sm font-semibold text-charcoal group-hover:text-maroon">Email marketing (satuan / series)</p>
+                <p class="text-xs font-bold text-maroon mt-1">Mulai dari Rp 100.000</p>
+              </button>
+
+              <button type="button" data-service="Template copywriting brand — Mulai dari Rp 500.000" class="service-btn w-full text-left p-3.5 rounded-2xl bg-cream border border-maroon/10 hover:border-maroon hover:bg-maroon-soft/40 transition-all group">
+                <p class="text-sm font-semibold text-charcoal group-hover:text-maroon">Template copywriting brand</p>
+                <p class="text-xs font-bold text-maroon mt-1">Mulai dari Rp 500.000</p>
+              </button>
+            </div>
+          </div>
+
+          <!-- 02 Social Media -->
+          <div class="rounded-3xl bg-cream-card border border-maroon/10 p-6 sm:p-7 shadow-sm flex flex-col">
+            <div class="flex items-center justify-between mb-5">
+              <span class="px-3 py-1 rounded-full bg-maroon-soft text-maroon text-xs font-bold">02</span>
+              <span class="text-xs font-medium text-muted">Social Media</span>
+            </div>
+            <h3 class="text-xl font-bold text-charcoal mb-5">Copywriting for Social Media</h3>
+
+            <div class="space-y-3 flex-1">
+              <button type="button" data-service="Script Threads — Mulai dari Rp 75.000" class="service-btn w-full text-left p-3.5 rounded-2xl bg-cream border border-maroon/10 hover:border-maroon hover:bg-maroon-soft/40 transition-all group">
+                <p class="text-sm font-semibold text-charcoal group-hover:text-maroon">Script Threads</p>
+                <p class="text-xs font-bold text-maroon mt-1">Mulai dari Rp 75.000</p>
+              </button>
+
+              <button type="button" data-service="Script carousel — Mulai dari Rp 100.000" class="service-btn w-full text-left p-3.5 rounded-2xl bg-cream border border-maroon/10 hover:border-maroon hover:bg-maroon-soft/40 transition-all group">
+                <p class="text-sm font-semibold text-charcoal group-hover:text-maroon">Script carousel</p>
+                <p class="text-xs font-bold text-maroon mt-1">Mulai dari Rp 100.000</p>
+              </button>
+            </div>
+
+            <p class="mt-5 text-xs text-muted bg-cream-surface/70 rounded-xl p-3 border border-maroon/10">
+              <strong>Catatan:</strong> hanya untuk copywriting saja. Tidak termasuk design.
+            </p>
+          </div>
+
+          <!-- 03 Meta Ads -->
+          <div class="rounded-3xl bg-cream-card border border-maroon/10 p-6 sm:p-7 shadow-sm flex flex-col">
+            <div class="flex items-center justify-between mb-5">
+              <span class="px-3 py-1 rounded-full bg-maroon-soft text-maroon text-xs font-bold">03</span>
+              <span class="text-xs font-medium text-muted">Meta Ads</span>
+            </div>
+            <h3 class="text-xl font-bold text-charcoal mb-5">Copywriting for Meta Ads</h3>
+
+            <div class="space-y-3 flex-1">
+              <button type="button" data-service="Ad copy — Mulai dari Rp 125.000" class="service-btn w-full text-left p-3.5 rounded-2xl bg-cream border border-maroon/10 hover:border-maroon hover:bg-maroon-soft/40 transition-all group">
+                <p class="text-sm font-semibold text-charcoal group-hover:text-maroon">Ad copy</p>
+                <p class="text-xs font-bold text-maroon mt-1">Mulai dari Rp 125.000</p>
+              </button>
+
+              <button type="button" data-service="Script iklan (video / gambar) — Mulai dari Rp 150.000" class="service-btn w-full text-left p-3.5 rounded-2xl bg-cream border border-maroon/10 hover:border-maroon hover:bg-maroon-soft/40 transition-all group">
+                <p class="text-sm font-semibold text-charcoal group-hover:text-maroon">Script iklan (video / gambar)</p>
+                <p class="text-xs font-bold text-maroon mt-1">Mulai dari Rp 150.000</p>
+              </button>
+
+              <button type="button" data-service="Landing page — Mulai dari Rp 800.000" class="service-btn w-full text-left p-3.5 rounded-2xl bg-cream border border-maroon/10 hover:border-maroon hover:bg-maroon-soft/40 transition-all group">
+                <p class="text-sm font-semibold text-charcoal group-hover:text-maroon">Landing page</p>
+                <p class="text-xs font-bold text-maroon mt-1">Mulai dari Rp 800.000</p>
+              </button>
+
+              <button type="button" data-service="Balas cepat CS (template chat WA) — Mulai dari Rp 450.000" class="service-btn w-full text-left p-3.5 rounded-2xl bg-cream border border-maroon/10 hover:border-maroon hover:bg-maroon-soft/40 transition-all group">
+                <p class="text-sm font-semibold text-charcoal group-hover:text-maroon">Balas cepat CS (template chat WA)</p>
+                <p class="text-xs font-bold text-maroon mt-1">Mulai dari Rp 450.000</p>
+              </button>
+            </div>
+
+            <p class="mt-5 text-xs text-muted bg-cream-surface/70 rounded-xl p-3 border border-maroon/10">
+              <strong>Catatan:</strong> hanya untuk copywriting saja. Tidak termasuk setting iklan, design, atau adscreative jadi.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== KENAPA PILIH YUHACOPYI ==================== -->
+    <section id="why" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-maroon">Keunggulan</span>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-charcoal">
+            Kenapa pilih yuhacopyi?
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="rounded-3xl bg-cream-card border border-maroon/10 p-7 shadow-sm">
+            <div class="w-11 h-11 rounded-2xl bg-maroon-soft text-maroon flex items-center justify-center font-display font-bold text-lg mb-5">1</div>
+            <p class="text-sm sm:text-base text-charcoal leading-relaxed font-medium">
+              Fokus ke UMKM. Bahasanya aku sesuaikan dengan cara pembelimu berkomunikasi, nggak pake bahasa kaku (kecuali kalo kamu minta)
+            </p>
+          </div>
+
+          <div class="rounded-3xl bg-cream-card border border-maroon/10 p-7 shadow-sm">
+            <div class="w-11 h-11 rounded-2xl bg-maroon-soft text-maroon flex items-center justify-center font-display font-bold text-lg mb-5">2</div>
+            <p class="text-sm sm:text-base text-charcoal leading-relaxed font-medium">
+              Berpengalaman di copy iklan Meta, sosmed, branding dari 2020, dan pernah bekerja sama dengan beberapa content creator untuk handle copywriting produk mereka.
+            </p>
+          </div>
+
+          <div class="rounded-3xl bg-cream-card border border-maroon/10 p-7 shadow-sm">
+            <div class="w-11 h-11 rounded-2xl bg-maroon-soft text-maroon flex items-center justify-center font-display font-bold text-lg mb-5">3</div>
+            <p class="text-sm sm:text-base text-charcoal leading-relaxed font-medium">
+              Bisa request model copy-nya, apakah hardselling, soft selling, storytelling, atau mix.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PORTFOLIO SECTION (RAW VERBATIM) ==================== -->
+    <section id="portfolio" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-cream-surface border-y border-maroon/10">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div class="max-w-2xl">
+            <span class="text-xs font-bold uppercase tracking-widest text-maroon">Portfolio Asli (Raw Copy)</span>
+            <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-charcoal">
+              10 Karya Copywriting Asli
+            </h2>
+            <p class="mt-3 text-sm sm:text-base text-muted">
+              Semua contoh di bawah adalah <strong>teks asli apa adanya</strong> tanpa revisi, supaya kamu bisa lihat langsung gaya tulisan yang bakal kamu dapatkan. Klik kartu mana saja untuk membaca versi lengkap &amp; menyalin teksnya.
+            </p>
+          </div>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div id="filterBar" class="flex flex-wrap gap-2 mb-8">
+          <button type="button" data-filter="Semua" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-maroon text-cream shadow-sm transition-all">
+            Semua (10)
+          </button>
+          <button type="button" data-filter="Branding & Marketplace" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-cream-card text-charcoal border border-maroon/15 hover:border-maroon transition-all">
+            Branding &amp; Marketplace
+          </button>
+          <button type="button" data-filter="Ads & Landing Page" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-cream-card text-charcoal border border-maroon/15 hover:border-maroon transition-all">
+            Ads &amp; Landing Page
+          </button>
+          <button type="button" data-filter="Email & CS" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-cream-card text-charcoal border border-maroon/15 hover:border-maroon transition-all">
+            Email &amp; CS
+          </button>
+          <button type="button" data-filter="Sosmed & Threads" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-cream-card text-charcoal border border-maroon/15 hover:border-maroon transition-all">
+            Sosmed &amp; Threads
+          </button>
+        </div>
+
+        <!-- Portfolio Cards Grid -->
+        <div id="portfolioGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Cards rendered dynamically from verbatim JS dataset -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROSES KERJAKU ==================== -->
+    <section id="process" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-maroon">Alur Kerja</span>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-charcoal">
+            Proses Kerjaku
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="rounded-3xl bg-cream-card border border-maroon/10 p-6 shadow-sm">
+            <span class="inline-block px-3 py-1 rounded-full bg-maroon text-cream text-xs font-bold mb-4">01</span>
+            <h3 class="text-lg font-bold text-charcoal mb-2">Brief Produk</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Kamu menjawab pertanyaan seputar produk kamu dan ekspektasi kamu terhadap copy yang akan dibuat.
+            </p>
+          </div>
+
+          <div class="rounded-3xl bg-cream-card border border-maroon/10 p-6 shadow-sm">
+            <span class="inline-block px-3 py-1 rounded-full bg-maroon text-cream text-xs font-bold mb-4">02</span>
+            <h3 class="text-lg font-bold text-charcoal mb-2">Riset Brand</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Aku pelajari sosmed/marketplacemu, deep research tentang niche produkmu dan pelajari audiensnya.
+            </p>
+          </div>
+
+          <div class="rounded-3xl bg-cream-card border border-maroon/10 p-6 shadow-sm">
+            <span class="inline-block px-3 py-1 rounded-full bg-maroon text-cream text-xs font-bold mb-4">03</span>
+            <h3 class="text-lg font-bold text-charcoal mb-2">Penulisan</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Copy dikerjakan sesuai brief dan hasil riset.
+            </p>
+          </div>
+
+          <div class="rounded-3xl bg-cream-card border border-maroon/10 p-6 shadow-sm">
+            <span class="inline-block px-3 py-1 rounded-full bg-maroon text-cream text-xs font-bold mb-4">04</span>
+            <h3 class="text-lg font-bold text-charcoal mb-2">Pengiriman</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Copy final dikirim, revisi tersedia bila diperlukan.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT & QUICK BRIEF GENERATOR ==================== -->
+    <section id="contact" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-maroon text-cream">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        <!-- Contact Info -->
+        <div class="lg:col-span-5 space-y-6">
+          <span class="inline-block px-3.5 py-1.5 rounded-full bg-cream/10 text-cream text-xs font-semibold">
+            Yuk ngobrol!
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight">
+            Mari mengobrol tentang copy-mu!
+          </h2>
+          <p class="text-cream/80 text-sm sm:text-base leading-relaxed">
+            Butuh service yang lain atau masih bingung mau mulai dari mana? Isi form di samping buat bikin draf chat WhatsApp otomatis, atau langsung hubungi aku lewat kontak di bawah.
+          </p>
+
+          <div class="space-y-4 pt-2 text-sm sm:text-base">
+            <a href="https://wa.me/6285175093997" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 text-cream hover:text-cream/80 transition-colors">
+              <span class="w-10 h-10 rounded-xl bg-cream/10 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </span>
+              <span>085175093997</span>
+            </a>
+
+            <a href="mailto:yuhacopyi@gmail.com" class="flex items-center gap-3 text-cream hover:text-cream/80 transition-colors">
+              <span class="w-10 h-10 rounded-xl bg-cream/10 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </span>
+              <span>yuhacopyi@gmail.com</span>
+            </a>
+
+            <div class="flex items-center gap-3 text-cream">
+              <span class="w-10 h-10 rounded-xl bg-cream/10 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 20l4-16m2 16l4-16M6 9h14M4 15h14"/></svg>
+              </span>
+              <span>@yuhacopyi</span>
+            </div>
+
+            <div class="flex items-center gap-3 text-cream">
+              <span class="w-10 h-10 rounded-xl bg-cream/10 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </span>
+              <span>Purbalingga, Jawa Tengah</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Brief Generator Form -->
+        <div class="lg:col-span-7 bg-cream-card text-charcoal rounded-3xl p-6 sm:p-8 shadow-xl">
+          <h3 class="text-xl font-bold text-charcoal mb-1">Quick Brief Generator</h3>
+          <p class="text-xs sm:text-sm text-muted mb-6">Isi singkat kebutuhanmu, lalu salin atau kirim langsung ke WhatsApp.</p>
+
+          <form id="briefForm" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="briefName" class="block text-xs font-semibold text-charcoal mb-1.5">Nama / Brand Kamu</label>
+                <input id="briefName" type="text" placeholder="Contoh: Nara Hijab" class="w-full px-4 py-3 rounded-xl bg-cream border border-maroon/15 text-sm focus:outline-none focus:ring-2 focus:ring-maroon/30 focus:border-maroon" />
+              </div>
+              <div>
+                <label for="briefStyle" class="block text-xs font-semibold text-charcoal mb-1.5">Gaya Copy</label>
+                <select id="briefStyle" class="w-full px-4 py-3 rounded-xl bg-cream border border-maroon/15 text-sm focus:outline-none focus:ring-2 focus:ring-maroon/30 focus:border-maroon">
+                  <option value="Mix (menyesuaikan)">Mix (menyesuaikan)</option>
+                  <option value="Hardselling">Hardselling</option>
+                  <option value="Soft selling">Soft selling</option>
+                  <option value="Storytelling">Storytelling</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="briefService" class="block text-xs font-semibold text-charcoal mb-1.5">Layanan yang Dibutuhkan</label>
+              <select id="briefService" class="w-full px-4 py-3 rounded-xl bg-cream border border-maroon/15 text-sm focus:outline-none focus:ring-2 focus:ring-maroon/30 focus:border-maroon">
+                <option value="Konsultasi / Butuh service lain">Konsultasi / Butuh service lain</option>
+                <option value="Marketplace (judul SEO & deskripsi produk) — Mulai dari Rp 60.000">Marketplace (judul SEO &amp; deskripsi produk) — Mulai dari Rp 60.000</option>
+                <option value="Tagline produk — Mulai dari Rp 100.000">Tagline produk — Mulai dari Rp 100.000</option>
+                <option value="Email marketing (satuan / series) — Mulai dari Rp 100.000">Email marketing (satuan / series) — Mulai dari Rp 100.000</option>
+                <option value="Template copywriting brand — Mulai dari Rp 500.000">Template copywriting brand — Mulai dari Rp 500.000</option>
+                <option value="Script Threads — Mulai dari Rp 75.000">Script Threads — Mulai dari Rp 75.000</option>
+                <option value="Script carousel — Mulai dari Rp 100.000">Script carousel — Mulai dari Rp 100.000</option>
+                <option value="Ad copy — Mulai dari Rp 125.000">Ad copy — Mulai dari Rp 125.000</option>
+                <option value="Script iklan (video / gambar) — Mulai dari Rp 150.000">Script iklan (video / gambar) — Mulai dari Rp 150.000</option>
+                <option value="Landing page — Mulai dari Rp 800.000">Landing page — Mulai dari Rp 800.000</option>
+                <option value="Balas cepat CS (template chat WA) — Mulai dari Rp 450.000">Balas cepat CS (template chat WA) — Mulai dari Rp 450.000</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="briefDetail" class="block text-xs font-semibold text-charcoal mb-1.5">Ceritain Singkat Produk / Targetmu</label>
+              <textarea id="briefDetail" rows="3" placeholder="Contoh: Mau bikin 3 ad copy buat produk hijab voal terbaru, target ibu-ibu muda usia 25-35 tahun..." class="w-full px-4 py-3 rounded-xl bg-cream border border-maroon/15 text-sm focus:outline-none focus:ring-2 focus:ring-maroon/30 focus:border-maroon resize-none"></textarea>
+            </div>
+
+            <!-- Live Preview -->
+            <div class="p-4 rounded-2xl bg-cream-surface border border-maroon/10">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-maroon mb-1.5">Preview Pesan WhatsApp</p>
+              <p id="briefPreview" class="text-xs sm:text-sm text-charcoal whitespace-pre-wrap leading-relaxed"></p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3 pt-1">
+              <button type="button" id="copyBriefBtn" class="flex-1 px-5 py-3.5 rounded-xl bg-cream-surface text-charcoal border border-maroon/20 font-semibold text-sm hover:bg-maroon-soft transition-colors">
+                Salin Brief
+              </button>
+              <a id="sendWaBtn" href="https://wa.me/6285175093997" target="_blank" rel="noopener noreferrer" class="flex-1 px-5 py-3.5 rounded-xl bg-maroon text-cream text-center font-semibold text-sm hover:bg-maroon-hover transition-colors shadow-sm">
+                Kirim ke WhatsApp ↗
+              </a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="py-8 px-4 sm:px-6 lg:px-8 bg-charcoal text-cream/70 text-center text-xs sm:text-sm">
+    <p>© <span id="yearNow"></span> <strong class="text-cream">yuhacopyi</strong> — Yuhanidz N. Iftihamah • Purbalingga, Jawa Tengah.</p>
+  </footer>
+
+  <!-- ==================== PORTFOLIO READER MODAL ==================== -->
+  <div id="portfolioModal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-charcoal/70 backdrop-blur-sm">
+    <div class="relative w-full max-w-4xl max-h-[90vh] bg-cream-card rounded-3xl shadow-2xl border border-maroon/15 flex flex-col overflow-hidden">
+      <!-- Modal Header -->
+      <div class="p-5 sm:p-6 border-b border-maroon/10 flex items-start justify-between gap-4 bg-cream">
+        <div>
+          <span id="modalCategory" class="inline-block px-3 py-1 rounded-full bg-maroon-soft text-maroon text-[11px] font-bold mb-2"></span>
+          <h3 id="modalTitle" class="text-lg sm:text-2xl font-extrabold text-charcoal leading-snug"></h3>
+        </div>
+        <button id="closeModalBtn" type="button" aria-label="Tutup modal" class="p-2 rounded-xl bg-cream-card border border-maroon/15 text-charcoal hover:bg-maroon hover:text-cream transition-colors shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Internal Tabs (Shown when portfolio has multiple items) -->
+      <div id="modalTabs" class="hidden px-5 sm:px-6 py-3 bg-cream-surface border-b border-maroon/10 flex flex-wrap gap-2"></div>
+
+      <!-- Raw Verbatim Copy Reader Area -->
+      <div class="p-5 sm:p-6 overflow-y-auto copy-scroll flex-1 bg-cream-card">
+        <div class="p-4 sm:p-6 rounded-2xl bg-cream border border-maroon/10">
+          <pre id="modalRawText" class="raw-copy-block text-sm text-charcoal"></pre>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="p-4 sm:px-6 border-t border-maroon/10 bg-cream flex flex-wrap items-center justify-between gap-3">
+        <span class="text-xs text-muted">Teks asli apa adanya (raw verbatim copy).</span>
+        <button id="copyModalBtn" type="button" class="px-5 py-2.5 rounded-full bg-maroon text-cream text-xs sm:text-sm font-semibold hover:bg-maroon-hover transition-colors shadow-sm">
+          Salin Copy
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast" class="fixed bottom-5 right-5 z-[60] hidden px-4 py-3 rounded-2xl bg-charcoal text-cream text-xs sm:text-sm font-medium shadow-lg border border-cream/10">
+    Berhasil disalin!
+  </div>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    // ---------- RAW VERBATIM PORTFOLIO DATASET (10 ITEMS, NO EDITS) ----------
+    const portfolios = [
+      {
+        id: 1,
+        title: "Script CS",
+        subtitle: "Follow Up CS Kelas Soft Cookies & Template Chat CS Ebook MPASI (7 Tahap)",
+        category: "Email & CS",
+        preview: "Ternyata jenis butter bisa mempengaruhi besar kecilnya cookies! Cold Butter buat Soft Cookies Besar, Melted Butter buat Soft Cookies Tipis...",
+        tabs: [
+          {
+            label: "Follow Up: Kelas Soft Cookies",
+            text: `1. FOLLOW UP CS: KELAS SOFT COOKIES
+VERSI 1 (Edukasi + Benefit)
+Ternyata jenis butter bisa mempengaruhi besar kecilnya cookies!
+Cold Butter buat Soft Cookies Besar
+Melted Butter buat Soft Cookies Tipis
+Yap, ini salah satu tips yang dibagikan Chef Fathiyah di Kelas Soft Cookies!
+Masih banyaaaak lagi tips lainnya yang bikin Soft Cookies Bunda jadi renyah di luar, lembut di dalam. Cocok deh buat ide jualan kamu!
+Selain itu, Bunda juga berkesempatan mendapatkan:
+✅ Resep Soft Cookies dengan 6 macam varian rasa Best Seller
+✅ File PDF, Video Tutorial, Tips and Trick
+✅ Bocoran alat, bahan, dan packaging
+✅ Design Sticker Premium
+✅ Puluhan Foto Profesional
+✅ Bimbingan langsung dengan Chef sampai bisa
+Hari ini hari terakhir promo 50%, Bun. Besok harga kembali normal!
+Bunda rencana mau payment jam berapa?
+
+VERSI 2 (Urgency + Scarcity)
+Bahaya kalau ditunda lagi
+Soalnya hari ini hari terakhir Promo Kelas Soft Cookies by Fathiyah Recipe, dan besok harga kembali normal
+Selesai ikut kelas ini, Bunda bakal bisa bikin Soft Cookies yang renyah di luar, lembut di dalam, sekaligus jadi ide jualan yang laris manis
+Di kelas ini, Bunda belajar bikin Soft Cookies dari nol ala Fathiyah Recipe dengan 6 varian rasa yang enak, unik, nggak monoton, dan sudah terbukti banyak yang suka!
+Saran aku, Bunda jangan tunda-tunda lagi, karena kuota promo hari ini tinggal untuk 5 orang saja!
+Jadi Bunda mau payment jam berapa?`
+          },
+          {
+            label: "Template CS: Ebook MPASI (7 Tahap)",
+            text: `2. TEMPLATE CHAT CS: EBOOK MPASI & PANDUAN MAKAN ANAK
+1) WELCOMING CHAT
+Selamat siang Bunda {{name}}
+Terima kasih telah memesan Ebook Panduan MPASI dan Serba-Serbi Masalah Makan Anak.
+Ebook ini membantu Bunda memahami MPASI dan menemukan solusi dari masalah makan anak di fase MPASI.
+Dengan pembelian ini, Bunda akan menerima:
+- Panduan MPASI dan Solusi Makan Anak
+- File PDF 100+ halaman
+- Tips dan Trick MPASI
+- BONUS 60 Resep MPASI BB Booster
+Agar pesanan bisa segera diproses, mohon Bunda menyelesaikan pembayaran sejumlah {{total_price}} dengan transfer ke salah satu rekening berikut:
+BCA: [nomor rekening]
+BNI: [nomor rekening]
+BRI: [nomor rekening]
+Mandiri: [nomor rekening]
+Atas Nama: [nama pemilik rekening]
+Setelah membayar, mohon segera konfirmasi dengan membalas chat ini ya, Bun, supaya pesanan langsung kami proses.
+
+2) FOLLOW UP 1 (Empati)
+Wah, sayang sekali, pesanan Bunda {{name}} belum bisa diproses karena pembayarannya belum masuk.
+Apakah ada kendala dengan pembayarannya?
+Kalau ada, langsung tanyakan dengan membalas chat ini ya, Bun. [nama admin] dengan senang hati akan membantu.
+
+3) FOLLOW UP 2 (Bantuan)
+Wah, pesanan {{product_name}} sudah siap kirim nih
+Tapi sayang, belum bisa aku kirim karena pembayaran Bunda belum masuk.
+Ada yang bisa aku bantu terkait pembayaran Ebook Panduan MPASI dan Serba-Serbi Masalah Makan Anak?
+Aku siap bantu supaya proses pembayarannya lebih mudah. Balas chat ini aja ya, Bun.
+
+4) FOLLOW UP 3 (Promo)
+Promo Khusus Hari Ini
+Untuk pembelian {{product_name}} sedang ada diskon Rp10.000, Bunda {{name}}. Jadi Bunda cukup membayar [harga diskon] saja!
+Balas chat ini buat dapetin diskonnya ya, Bun.
+Sssttt, diskon ini hanya untuk hari ini, besok harga ini sudah tidak berlaku, mayan kan bun promonya.
+
+5) FOLLOW UP 4 (FOMO)
+Kalau Bunda tunda lagi, bisa kehabisan beneran nih.
+Soalnya {{product_name}} lagi laris manis.
+Tapi khusus Bunda {{name}}, aku bisa kasih harga promo. Kuotanya tinggal 10 item, telat dikit langsung habis, Bun!
+Untuk order, langsung balas chat ini ya.
+
+6) KONFIRMASI PEMBAYARAN
+Selamat! Pembayaran Bunda {{name}} untuk {{product_name}} senilai {{total_price}} sukses!
+Pesanan Bunda sedang kami proses. Ebook dan bonus lainnya bisa Bunda akses di:
+👉 [link akses]
+atau
+👉 [link member area]
+(Simpan nomor ini atau salin link di atas supaya link bisa diklik.)
+Username: {{email}}
+Password: [dikirim terpisah / sesuai sistem]
+File PDF dan kelas Bonus bisa Bunda akses di menu "Kursus Saya".
+Kalau ada kendala saat login, langsung chat aku ya.
+(Ini adalah pesan otomatis.)
+
+7) UPSELLING
+Buruan! Hanya untuk Bunda {{name}}
+[Nama produk] dari harga Rp180.000 jadi hanya Rp140.000.
+Produk ini sedang laris manis dan tinggal 15 pcs saja. Chat aku sekarang untuk order sebelum kehabisan!`
+          }
+        ]
+      },
+      {
+        id: 2,
+        title: "Marketplace Copy",
+        subtitle: "Kilau Home, Nara Hijab, dan Rempah Mbok Sri",
+        category: "Branding & Marketplace",
+        preview: "JUDUL PRODUK: Cairan Pel Lantai Wangi Lemon 1 Liter Pembersih Lantai Keramik Granit Kilau Home...",
+        tabs: [
+          {
+            label: "Kilau Home",
+            text: `1. Kilau Home
+JUDUL PRODUK: Cairan Pel Lantai Wangi Lemon 1 Liter Pembersih Lantai Keramik Granit Kilau Home
+DESKRIPSI:
+Kilau Home adalah cairan pembersih lantai serbaguna untuk keramik dan granit. Cukup campur dengan air, pel seperti biasa, dan lantai tidak terasa lengket.
+Cukup pel sekali, lantai langsung terasa bersih dan wangi lemon segar menyerbak ke seluruh rumah.
+KEUNGGULAN:
+✅ Aroma lemon yang segar dan tidak menyengat
+✅ Membersihkan noda dan debu pada lantai
+✅ Cukup 1 tutup untuk 1 ember air, jadi lebih hemat
+✅ Tidak meninggalkan rasa lengket pada lantai
+SPESIFIKASI: Isi: 1 liter | Aroma: Lemon | Cocok untuk: Lantai keramik dan granit
+CARA PAKAI:
+1. Tuangkan 1 tutup (±[ ] ml) ke dalam 1 ember air ([ ] liter).
+2. Aduk sebentar.
+3. Pel lantai seperti biasa. Tidak perlu dibilas.
+INFO PENTING:
+• Jauhkan dari jangkauan anak-anak.
+• Hanya untuk pemakaian luar, jangan diminum.
+• Hindari kontak langsung dengan mata. Jika terkena, bilas dengan air bersih.
+• Simpan di tempat sejuk, jauh dari sinar matahari langsung.
+PENGIRIMAN:
+🚚 Pesanan masuk sebelum jam 13.00 WIB diproses hari ini.
+🚚 Pesanan masuk setelah jam 13.00 WIB diproses besok.
+🚚 Estimasi sampai 2-3 hari setelah dikirim (tergantung ekspedisi dan lokasi tujuan).
+📦 Karena produk cair, botol dikemas dengan [bubble wrap / plastik pelindung] supaya lebih aman selama pengiriman.
+Pengiriman tidak diproses di hari libur nasional.
+SEBELUM ORDER: Pastikan lantai di rumahmu cocok dengan pembersih kami. Bingung? Chat dulu aja`
+          },
+          {
+            label: "Nara Hijab",
+            text: `2. Nara Hijab
+JUDUL PRODUK: Hijab Instan Jersey Bergo Tanpa Peniti Hijab Praktis Harian Kerja Kuliah Nara Hijab
+DESKRIPSI:
+Nara Hijab adalah hijab instan dari bahan jersey yang lembut, adem, dan melar, cocok untuk untuk dipakai seharian di kantor, kampus, atau jalan santai.
+Telat bangun, tinggal pakai, berangkat. Nggak perlu peniti, nggak perlu ngaca lama-lama.
+KEUNGGULAN:
+✅ Langsung pakai, tanpa peniti dan langsung nemplok
+✅ Bahan jersey lembut, nyaman dipakai
+✅ Mudah menyesuaikan bentuk kepala karena bahannya melar
+✅ 10 pilihan warna netral dan pastel yang gampang mix and match
+SPESIFIKASI: Bahan: Jersey | Model: Bergo instan (tanpa peniti) | Ukuran: All size, muat lingkar kepala [ ]-[ ] cm | Panjang depan: [ ] cm | Panjang belakang: [ ] cm | Warna: [sebutkan 10 warna]
+CARA PAKAI:
+1. Masukkan dari bagian kepala.
+2. Rapikan bagian depan dan belakang.
+3. Selesai, siap berangkat.
+CARA PERAWATAN:
+• Cuci dengan tangan atau mesin mode lembut
+• Jangan diperas kuat
+• Setrika suhu rendah jika perlu
+PENGIRIMAN:
+🚚 Pesanan masuk sebelum jam 13.00 WIB diproses hari ini.
+🚚 Pesanan masuk setelah jam 13.00 WIB diproses besok.
+🚚 Estimasi sampai 2-3 hari setelah dikirim (tergantung ekspedisi dan lokasi tujuan).
+📦 Hijab dilipat rapi dan dikemas dalam [plastik/packing] supaya tetap bersih sampai tujuan.
+Pengiriman tidak diproses di hari libur nasional.
+SEBELUM ORDER:
+• Warna asli bisa sedikit berbeda dari foto karena pencahayaan layar.
+• Cek ukuran lingkar kepala dan panjang di atas sebelum checkout.
+• Bingung pilih warna atau ukuran? Chat kami dulu, kami bantu.`
+          },
+          {
+            label: "Rempah Mbok Sri",
+            text: `3. Rempah Mbok Sri
+JUDUL PRODUK: Wedang Jahe Merah Instan 10 Sachet Minuman Rempah Tradisional Seduh Hangat Mbok Sri
+DESKRIPSI:
+Hujan di luar, ingin yang hangat dan sehat? Seduh segelas wedang jahe merah mbok sri yang hangat dan wangi rempah.
+Rempah Mbok Sri adalah wedang jahe merah instan dengan racikan rempah tradisional. Tinggal seduh dengan air panas, siap jadi teman santai di rumah, kantor, atau saat kumpul keluarga.
+KEUNGGULAN:
+✅ Rasa jahe merah hangat dengan aroma rempah
+✅ Praktis, cukup diseduh air panas
+✅ 1 sachet untuk 1 gelas, mudah dibawa ke kantor
+✅ Kemasan sachet terpisah, jadi tetap rapi dan higienis
+KOMPOSISI: [Isi sesuai label produk, contoh: jahe merah, serai, gula aren, [ ]]
+ISI PAKET: 10 sachet @ [ ] gram
+CARA SEDUH:
+1. Tuang 1 sachet ke dalam gelas.
+2. Tambahkan ±[ ] ml air panas.
+3. Aduk rata, sajikan hangat.
+CARA SIMPAN: Simpan di tempat kering dan sejuk. Setelah sachet dibuka, sebaiknya langsung dihabiskan.
+INFO PENTING:
+• Izin edar: [nomor BPOM/PIRT]
+• Halal: [nomor/keterangan, jika ada]
+• Ibu hamil, ibu menyusui, atau yang sedang dalam pengobatan sebaiknya konsultasi dulu dengan tenaga kesehatan sebelum mengonsumsi.
+• Kadaluarsa: [lihat di kemasan]
+PENGIRIMAN:
+🚚 Pesanan masuk sebelum jam 13.00 WIB diproses hari ini.
+🚚 Pesanan masuk setelah jam 13.00 WIB diproses besok.
+🚚 Estimasi sampai 2-3 hari setelah dikirim (tergantung ekspedisi dan lokasi tujuan).
+📦 Sachet dikemas dalam [box/plastik] supaya tidak mudah rusak atau tertekan.
+Pengiriman libur di hari libur nasional.`
+          }
+        ]
+      },
+      {
+        id: 3,
+        title: "Landing Page Copy",
+        subtitle: "Kelas Online Excel dari Nol & Buku Resep Masakan by Yanesthi",
+        category: "Ads & Landing Page",
+        preview: "HOOK: Bosan Kerja Manual Terus? Kuasai Excel dalam 1 Bulan. Dari Nol, Sampai Jago...",
+        tabs: [
+          {
+            label: "Kelas Excel dari Nol",
+            text: `1. Kelas Online Excel dari Nol
+HOOK:
+Bosan Kerja Manual Terus? Kuasai Excel dalam 1 Bulan. Dari Nol, Sampai Jago
+Alternatif 1: Lebih dari 80% Pekerjaan Butuh Excel. Kamu Sudah Bisa Belum?
+Alternatif 2: Excel Itu Nggak Susah, Kalau Belajar dari Tempat yang Bener
+PROBLEM:
+Kalau ini yang sering kamu rasain:
+Rumus Excel bikin pusing, nggak tau harus mulai dari mana
+Mulai belajar, tapi nggak paham sama tutorial di YouTube
+Nggak punya temen belajar buat sharing
+Percayalah, yang ngerasain hal ini nggak cuma kamu aja.
+Kebanyakan orang gagal belajar Excel bukan karena nggak mampu, tapi karena materinya nggak dari dasar, penjelasannya ribet, dan nggak relevan sama kerjaan sehari-hari.
+SOLUTION:
+Di Kelas Online Excel dari Nol ini, kamu akan:
+✅ Belajar dari dasar, dijelasin dengan bahasa yang mudah dicerna
+✅ Akses materi online, bisa belajar kapan pun sesuai jadwalmu sendiri
+✅ Paham rumus Excel yang beneran dipakai di kerjaan
+✅ Latihan soal praktis biar langsung bisa dipraktekkan
+Yang bakal kamu pelajari:
+6 Rumus Dasar dan Rumus Auto Update
+Data Cleaning (TEXTJOIN, CONCATENATE, LEFT, MID, RIGHT, dan lainnya)
+Logika di Excel (IF, Nested IF, OR, AND)
+Pengembangan Rumus Dasar (COUNTIF, COUNTIFS, SUMIF, SUMIFS)
+Lengkap dengan Latihan Soal
+PROOF:
+Dibimbing langsung oleh Faris Ahmad, expert Excel yang sudah dipercaya 290.000+ pengikut di media sosial. Materi disampaikan singkat, praktis, dan ramah pemula.
+[TESTIMONI]
+OFFER:
+Bonus yang kamu dapat:
+Grup diskusi WhatsApp bareng mentor dan sesama member
+E-Certificate Excel Hack Academy
+Akses seumur hidup
+Kelas sejenis bisa kamu temukan di tempat lain, dengan harga 500 ribu sampai jutaan.
+Di sini? Cukup Rp139.000 aja (dari Rp278.000).
+Tapi kalau kamu tunda, kamu kehilangan:
+❌ Harga promo ini
+❌ Kesempatan upgrade skill yang langsung kepake di kerjaan
+❌ Fasilitas selengkap ini dengan harga semurah ini
+CTA: Yuk join sekarang sebelum harga naik! [TOMBOL CTA]`
+          },
+          {
+            label: "Buku Resep by Yanesthi",
+            text: `2. Buku Resep Masakan by Yanesthi
+HOOK (3 alternatif headline):
+HEADLINE 1: Hadirkan Rasa Istimewa di Rumah Bunda dengan Resep Masakan Kami. Resep rumahan dari ibu jago masak, praktis dibuat dengan bahan yang mudah dicari
+HEADLINE 2: Bikin Masakan Enak Nggak Selalu Ribet! Dengan resep ini, Bunda bisa bikin masakan rumahan dengan mudah menggunakan bahan sederhana. Cocok juga untuk memulai bisnis kuliner Bunda.
+HEADLINE 3: Bahan Sederhana, Rasa Istimewa. Dapatkan Buku Resep 35+ Masakan Rumahan yang cocok untuk hidangan keluarga
+PROBLEM + AGITASI:
+Kalau Bunda setiap mau masak kepikiran hal ini:
+- Galau mau masak apa
+- Ngerasa nggak pinter masak
+- Ngerasa masak itu ribet
+- Udah lihat resep, tapi bahannya susah ditemui
+- Mager masak, akhirnya beli
+Dan ini terjadi terus-menerus, hati-hati...
+Bisa BONCOS, Bun. Uangnya keluar terus buat makan di luar.
+Padahal kalau Bunda mau belajar masak, pengeluaran bisa jauh lebih hemat. Bayangin aja, satu porsi makanan di luar bisa habis Rp15.000 sampai Rp30.000, itu baru untuk satu orang. Dengan uang segitu, Bunda sudah bisa bikin beberapa porsi sayur, lauk, dan sambal buat sekeluarga.
+Nggak cuma hemat. Dengan masak sendiri, Bunda bisa menghidangkan masakan yang bersih dan higienis, kesehatan keluarga pun lebih terjaga.
+SOLUTION:
+Kalau kendala Bunda hanya merasa nggak jago masak, bingung mau masak apa, merasa masak itu ribet, dan bahannya susah dicari, Bunda perlu Buku Resep by Yanesthi ini.
+Dengan buku resep ini, Bunda bisa:
+- Membuat masakan rumahan dengan bahan-bahan yang mudah ditemukan
+- Membuat masakan keluarga dengan cita rasa yang enak
+- Memulai bisnis kuliner
+- Menjadi content creator di bidang kuliner
+Di dalam buku resep ini, Bunda akan mendapatkan:
+- Tutorial masak yang super lengkap, step by step, dijelaskan mendetail dan mudah dipahami
+- 35+ resep masakan yang bervariasi
+- List bahan masakan untuk memudahkan Bunda belanja
+- Tips dan trick rahasia agar memasak jadi lebih mudah
+- Update berkala dalam bentuk file
+PROOF:
+Buku ini ditulis oleh Bunda Yanesthi, content creator di Instagram yang dipercaya oleh 132 ribu Ibu Hebat.
+Berikut beberapa testimoni Ibu Hebat yang sudah menggunakan buku resep ini:
+[TESTIMONI]
+OFFER + CTA:
+Kesempatan nggak datang dua kali, Bun. Jangan lewatkan kesempatan buat dapetin buku resep ini.
+Untuk batch ini, kita hanya cetak 100 pcs, sementara WA yang masuk sudah lebih dari 50.
+Khusus batch ini juga ada promo launching : dari Rp259.000 jadi hanya Rp129.000.
+Caranya gampang: Bunda cukup isi formulir, transfer, dan buku akan kami kirim ke rumah Bunda.`
+          }
+        ]
+      },
+      {
+        id: 4,
+        title: "Homepage Aplikasi Copy — Salink.id",
+        subtitle: "Struktur lengkap homepage SaaS dari Hero sampai Pricing",
+        category: "Branding & Marketplace",
+        preview: "[SECTION 1: HERO] Headline: All In One. Satu Platform untuk Semua Kebutuhan Bisnis Digitalmu...",
+        tabs: [
+          {
+            label: "Homepage Salink.id",
+            text: `[SECTION 1: HERO]
+Headline: All In One. Satu Platform untuk Semua Kebutuhan Bisnis Digitalmu. Stop Pusing Pakai 5 Tools Berbeda.
+Sub-headline: Buat landing page, jual produk digital, kelola affiliate, hingga terima pembayaran, semuanya dalam satu tempat yang simpel dan aman. Tanpa coding, tanpa ribet.
+CTA Button: Mulai Gratis Sekarang (Tanpa Kartu Kredit)
+Social Proof: 1.100+ solopreneur & kreator sudah mempercayakan bisnisnya di Salink.id.
+
+[SECTION 2: MENGAPA SALINK.ID?]
+- Pusat Kendali Tunggal: Gak perlu langganan banyak aplikasi mahal. Semua urusan bisnis ada di satu dashboard.
+- Anti Ribet & Tanpa Coding: Setup kilat. Pemula yang gaptek pun bisa langsung jualan hari ini.
+- Transaksi & Data Aman: Sistem pembayaran sudah terenkripsi penuh. Bisnis tenang, cuan aman.
+
+[SECTION 3: FITUR UTAMA]
+- Landing Page Kilat: Bikin halaman jualan profesional dalam hitungan klik. Tanpa coding!
+- Link-In-Bio Interaktif: Satukan semua link penting dan ubah pengikut sosmed jadi pembeli.
+- Integrasi Facebook Pixel: Pantau performa iklan biar nggak boncos.
+- Otomasi Produk Digital: Jual e-book, kelas online, atau webinar dengan sistem kirim otomatis.
+- Sistem Affiliate Mandiri: Gaet ratusan marketer buat jualin produkmu pakai marketing kit siap pakai.
+- WhatsApp & Email Automation: Follow-up customer otomatis tanpa capek ngetik manual.
+- Multi-Payment Otomatis: Terima QRIS, e-wallet, dan bank transfer tanpa konfirmasi manual.
+
+[SECTION 4: DUKUNGAN TIM]
+Butuh Bantuan?
+Tim mentor dan support kami siap membantumu kapan saja kalau kamu mentok atau butuh arahan strategi bisnis.
+
+[SECTION 5: SOCIAL PROOF / TESTIMONI]
+"Semenjak pakai Salink.id, urusan jualan digital jadi ringkes banget. Gak pusing nyambung-nyambungin banyak aplikasi lagi!" [Nama User / Kreator]
+
+[SECTION 6: FINAL CTA & PRICING]
+Sederhana, Transparan, Tinggal Action!
+- Paket Free (0/bulan): Cocok buat kamu yang baru mulai eksplorasi.
+- Paket Pro (49k/bulan): Akses fitur tanpa batas, tanpa batasan produk digital, custom domain, dan prioritas support.
+CTA Button: Coba Gratis Sekarang Juga!`
+          }
+        ]
+      },
+      {
+        id: 5,
+        title: "Email Marketing Copy",
+        subtitle: "Email Series 7 Hari Public Speaking & Email Sales Ebook Buku Resep",
+        category: "Email & CS",
+        preview: "HARI 1 — Subject: (nama), udah tahu ini belum? Hai Kak (nama), kenalin, aku (nama admin) dari belajardisini.id...",
+        tabs: [
+          {
+            label: "Email Series 7 Hari: Public Speaking",
+            text: `1. EMAIL SERIES 7 HARI: KELAS ONLINE PUBLIC SPEAKING (belajardisini.id)
+HARI 1 — Subject: (nama), udah tahu ini belum?
+Hai Kak (nama), kenalin, aku (nama admin) dari belajardisini.id. Aku ada pertanyaan nih buat Kak (nama), boleh ya?
+Pernah nggak sih kak (nama) ngerasa kesulitan ngomongin apa yang lagi dipikiran? Kok rasanya beda antara yang dipikirin sama kata-kata yang keluar?
+Atau ngomongnya belibet, kebanyakan "anu" dan "mmm", dan susah banget ngilanginnya?
+Atau mungkin kamu grogi parah, keringat dingin, dan langsung "big NO" kalau harus ngomong di depan umum?
+Pernah ngerasain salah satunya? Atau malah sering?
+Pengen nggak sih ngilangin semua itu? Bisa kok. Caranya: belajar public speaking.
+"Kok public speaking? Masalahku kan cuma susah nyampein ide. Emang perlu?"
+Kalau kamu juga mikir gitu, jawabannya: iya, penting banget.
+Public speaking bukan cuma soal ngomong di depan banyak orang. Skill ini juga bikin kamu lebih pede, lebih lancar ngobrol, lebih berani beropini, dan lebih siap buat negosiasi atau interview kerja. Dengan latihan yang tepat, kamu bisa lebih siap ngomong di banyak kesempatan.
+Pas banget, 3 hari ke depan aku bakal kirim tips public speaking gratis buat kamu:
+✅ Tips ngomong anti belibet
+✅ Tips ngomong lancar anti ngeblank
+✅ Tips pede di depan banyak orang
+Pastikan cek email dari aku terus ya!
+Salam hangat, (nama admin), belajardisini.id
+
+HARI 2 — Subject: (nama), ini tipsnya biar ngobrol enak, nggak belibet mulu!
+Hai Kak (nama), kemarin kita udah kenalan ya. Hari ini aku tepatin janji: aku kasih tau gimana caranya ngomong lancar tanpa belibet.
+Sama kayak kamu, aku juga dulu sering belibet. Pas lagi semangat cerita, ngomongnya jadi cepeeet banget saking excited-nya. Pas nervous juga kecepetan, soalnya pengen cepet kelar, misalnya waktu presentasi di depan orang banyak. Hasilnya, orang nggak nangkep poinku dan aku disuruh ngulang cerita.
+Kamu pernah gitu juga nggak, Kak? Pengen ngomongnya lebih pelan dan nggak belibet?
+Ada tipsnya. Aku dapet dari Kak Ajeng Dinanti, mentor public speaking aku: baca buku dengan bersuara.
+Maksudnya? Aku baca buku, tapi setiap katanya diucapkan lantang, bukan dibaca dalam hati. Coba deh!
+Aku luangin 10 sampai 20 menit tiap hari. Awalnya susah nyamain tempo antara tulisan dan suara, tapi lama-lama terbiasa. Makin sering dipraktekin, ngomongku makin pelan dan nggak belibet.
+Makasih banyak buat Kak Ajeng yang udah ngasih tips ini, hehe. Kak (nama) coba praktekin juga ya!
+
+HARI 3 — Subject: Anti ngeblank, ternyata gini caranya ngomong lancar dan nggak nervous
+Kak (nama) pernah nggak, tiba-tiba lupa mau ngomong apa? Grogi, terus ngeblank?
+Gemes nggak sih pengen ngilangin kebiasaan itu, tapi bingung caranya?
+Ini cara aku ngatasinnya:
+1. Siapin materi dengan matang. Biar tau persis apa yang mau disampaikan.
+2. Latihan berulang. Meski cuma di lingkup kecil, tetap latihan biar pas tampil lancar dan gampang dipahami audiens.
+3. Rileks sebelum mulai. Tarik napas dalam-dalam dan tenangin pikiran supaya grogi nggak menguasai kita.
+4. Perhatiin tempo. Jangan buru-buru. Pelan-pelan aja biar nggak kebanyakan "mmm" atau "anu". Ada jeda itu wajar, yang penting pesannya nyampe.
+Semua tips ini aku dapet dari Kak Ajeng Dinanti.
+Siapa sih Kak Ajeng? Beliau public speaker, MC, host, sekaligus penyiar radio yang udah malang melintang sejak 2015, dan sering diundang jadi pemateri di berbagai seminar dan kelas offline. (Photo kak ajeng)
+
+HARI 4 — Subject: Kak (nama) introvert atau extrovert, nih?
+Pernah denger orang bilang gini? "Ah, nggak mau ngomong di depan umum, malu. Aku kan introvert."
+Padahal public speaking nggak ada hubungannya sama itu. Introvert atau extrovert, sama-sama bisa jago public speaking.
+Kata Kak Ajeng, salah satu kuncinya adalah PEDE. Kalau kamu masih malu-malu ngomong di depan banyak orang, coba tips ini:
+✅ Siapin diri sebaik mungkin sebelum maju. Bukan cuma materi, tapi juga penampilan, biar kamu bisa all out di panggung.
+✅ Tulis materi sebaik mungkin dan latih penyampaiannya berulang kali. Makin familiar, makin nggak gampang grogi.
+✅ Latih nada suara, intonasi, sampai gestur tubuh di depan kaca. Kamu jadi kelihatan lebih meyakinkan dan percaya diri.
+✅ Tarik napas dalam-dalam sebelum mulai ngomong, biar lebih rileks dan fokus.
+Tips ini aku dapet dari mentorku, Kak Ajeng Dinanti. Kak Ajeng buka Kelas Online Public Speaking:
+- Belajar public speaking dari dasar, termasuk modal apa aja yang kamu butuhin jadi public speaker
+- Kak Ajeng spill rahasia dapurnya buat jadi public speaker handal
+- Belajar mengenali diri sendiri sebagai public speaker
+- Teknik-teknik biar public speaking-mu makin keren
+Kamu juga dapat: Upgrade materi tanpa biaya tambahan & Akses seumur hidup, bisa dibuka dari mana saja.
+Karena masih masa pre-order, ada harga spesial: Dari Rp300.000 jadi hanya Rp144.000 (selama pre-order). Harga ini berlaku sampai [tanggal]. Setelah itu harga kembali normal.
+
+HARI 5 — Subject: Gimana Kak (nama), udah dipraktekin tipsnya?
+Udah dipraktekin belum nih? Atau mau tips lagi?
+Satu hal yang perlu diperhatiin saat public speaking: reaksi audiens. Reaksinya ada dua:
+- Positif: antusias, memperhatikan, banyak bertanya
+- Negatif: sibuk sendiri, ngobrol, ngantuk
+Kalau audiens mulai lepas, ada 3 cara narik fokus mereka lagi: 1. Buat sesi Q&A 2. Lempar pertanyaan ke audiens 3. Buat sesi ice breaking.
+Mau tips-tips lainnya dari Kak Ajeng? Yuk ikut Kelas Online Public Speaking-nya! Mumpung masih ada promo pre-order, yuk join sekarang juga!
+
+HARI 6 — Subject: Kak (nama) masih belum daftar juga?
+Beneran mau asah skill public speaking-nya, Kak?
+Mumpung masih pre-order, ada diskon 52%: Dari Rp300.000 jadi hanya Rp144.000
+Harga ini berlaku sampai besok ya, Kak.
+Kak Ajeng udah berpengalaman ngajar kelas public speaking secara offline, dan ini kata mereka: [TESTIMONI]
+
+HARI 7 — Subject: Sayang banget, hari ini Pre-Order berakhir
+Panggilan terakhir buat Kak (nama)!
+Hari ini, harga Kelas Online Public Speaking Rp144.000 (dari Rp300.000) berakhir. Mulai besok, harga kembali normal.
+Masih mau nunda, Kak? Padahal ini yang bakal kamu dapat:
+- Belajar Public Speaking dari Nol
+- Rahasia Dapur Public Speaker Handal
+- Kenali Dirimu sebagai Public Speaker
+- Teknik Jitu biar Public Speaking-mu Makin Keren
+Plus bonus: Upgrade materi tanpa biaya tambahan & Akses seumur hidup, bisa dibuka dari mana saja.`
+          },
+          {
+            label: "Email Sales: Ebook Buku Resep",
+            text: `2. EMAIL SALES: EBOOK BUKU RESEP
+Subject: Besok masak apa lagi ya, Bun?
+Setiap hari mikirin "Besok mau masak apa lagi ya?"
+Sampai pusing, karena kehabisan ide menu.
+Mau masak menu yang sama, eh suami sama anak protes, katanya bosen.
+Bunda sering gini juga, nggak?
+Jujur ya, Bun, aku dulu juga sering ngalamin hal ini, dan itu wajar banget.
+Tapi kemudian aku beli buku resep dari Yanesthi ini, Bun. Isinya lengkap banget!
+✅ 40+ resep masakan rumahan yang bikin masakanku makin variatif, jadi nggak pusing mikirin menu lagi
+✅ Video tutorial, jadi Bunda nggak bingung sama step by step-nya
+✅ Bonus Fundamental Bisnis, Fotografi Produk, dan kelas Canva
+Aku belinya di sini ya, Bun 👉 (link)`
+          }
+        ]
+      },
+      {
+        id: 6,
+        title: "Script Sosmed (Video) — Chef Fathiyah",
+        subtitle: "Konten branding & promosi untuk video pendek edukasi baking",
+        category: "Sosmed & Threads",
+        preview: "1. Branding | Roti | Alasan kenapa roti bisa bantet dan tips agar gak bantet...",
+        tabs: [
+          {
+            label: "Semua Script Video (1–4)",
+            text: `1. Branding | Roti | Alasan kenapa roti bisa bantet dan tips agar gak bantet
+Intro: Tulisan "Rotimu bantet? Mungkin kamu melakukan 3 kesalahan ini" dengan background chef memegang roti yang empuk
+Script isi: Ternyata, ini permasalahan yang sering dialami oleh pemula, yaitu sering gagal bikin roti karena hasilnya bantat. Kok bisa? Ini bisa terjadi ada 3 alasan. Yang pertama, ini bisa karena ragi yang tidak aktif... Yang kedua, ini bisa berarti adonan yang kamu gunakan kurang istirahat... Yang ketiga, waktu menguleni yang kurang tepat. Bisa terlalu lama atau terlalu sebentar...
+CTA: Kalau kamu ada pertanyaan lain tentang baking, bisa langsung tulis di kolom komentar aja ya!
+Caption: Permasalahan yang biasa dialami para bakers = Roti Bantat! Dan ternyataa, roti bantat ini bisa kamu hindari loh! Kamu cukup menghindari penyebab kenapa roti bisa bantat, dan untuk tahu penyebabnya, lihat video sampai selesai ya.. Kamu pernah juga bikin roti tapi hasilnya bantat? Sharing di kolom komentar yuk!
+
+2. Branding | Salad Buah | Tips Mudah agar Buah Tidak Berubah Warna Setelah Dipotong
+Intro: Muncul Teks 3 Hal yang harus kamu lakukan agar buah potong tidak berubah warna dengan background Chef sedang membuat salad buah
+Script isi: Yang pertama, potong buah di dalam air yang mengalir. Yang kedua, rendam potongan buah ke dalam air garan. Yang ketiga, pakai air lemon.
+CTA: Klik link di bio aku buat join ya!
+Caption: Bikin salad buah nggak susah kok, beneran, kalau kamu tahu triknya. Kayak ini, kamu perlu tahu trik biar buah nggak berubah warna setelah dipotong. Trik yang simpel tapi bisa bikin salad buahmu auto cantik dan fresh terus! Tertarik belajar bikin salad buah? Klik lik di bio aku ya!
+
+3. Branding | Roti | Penyebab adonan gagal
+Intro: Muncul Teks "Adonan rotimu gagal? Mungkin salah satu dari 6 hal ini penyebabnya!" dengan backgorund chef sedang membuat roti
+Script isi: Muncul Teks: 1. Telur tidak segar. 2. Salah membeli bahan repack. 3. Salah memilih gula. 4. Kondisi ruangan yang hangat atau panas. 5. Tidak mengayak adonan kering. 6. Cara mengaduk yang salah.
+CTA: Follow aku untuk tips baking lainnya.
+Caption: Jangan sampai salah! keliatan sepele tapi bisa bikin adonan roti kamu gagal! Jangan sampe nyesel dan akhirnya buang adonan kamu, jadi mubadzir kan.. Catat atau save postingan ini biar bisa dibaca lagi nanti..
+
+4. Promosi | Salad Buah | Edukasi harga jual
+Intro: Enaknya dijual berapa, ya?
+Script isi: Hayo.. siapa yang mau jualan sering bingung mikirin harga jual? Terus pas udah jualan, eh ternyata boncos! Nasib deh. Bikin harga jual nggak bisa sembarangan! Sini aku kasih tau caranya bikin harga jual ✅ Hitung total biaya harga bahan baku ...`
+          }
+        ]
+      },
+      {
+        id: 7,
+        title: "Script Iklan Video Talking Head",
+        subtitle: "Kelas Design Logo (3 Angle) & Ebook Romantisme (5 Angle)",
+        category: "Ads & Landing Page",
+        preview: "Cuma dengan bikin logo aja, gue bisa ngasilin uang sampai ribuan dollar. Gue dibayar pakai dollar karena ini hasil dari menang kontes...",
+        tabs: [
+          {
+            label: "Kelas Design Logo (3 Angle)",
+            text: `1. KELAS DESIGN LOGO (3 Angle)
+SCRIPT 1 (Angle: Income Proof)
+Cuma dengan bikin logo aja, gue bisa ngasilin uang sampai ribuan dollar.
+Gue dibayar pakai dollar karena ini hasil dari menang kontes di web luar, namanya 99designs.
+Di web ini ada kontes logo yang bisa diikutin siapa aja, dan kalau menang bisa dapat ratusan dollar untuk satu logo.
+"Ah, lo kan jago, makanya bisa menang." Ah, nggak juga. Banyak orang yang belajar bikin desain dari nol dan akhirnya bisa menang juga. Ini hasil dari member kelas gue. [TAMPILKAN SS TESTIMONI MEMBER]
+Yap, gue punya kelas desain logo dari nol buat lo yang pengen belajar desain logo sampai mahir.
+Nggak cuma materi bikin logo, di kelas ini gue juga kasih materi branding, bikin portofolio, sampai copywriting, biar lo bisa menang kontes juga kayak gue.
+Ada juga live bedah logo, dan lo bebas tanya-tanya seputar logo ke gue langsung.
+Tertarik join? Langsung klik link di bawah ini ya.
+
+SCRIPT 2 (Angle: Cara Kerja Platform)
+Gue bisa ngasilin ratusan dollar cuma dari menang kontes logo di web ini.
+Namanya 99designs. Di sini gue biasa ikut kontes logo yang sekali menang bisa dapat ratusan dollar.
+Selain 99designs, gue juga biasanya dapat klien dari sosmed gue.
+Nah, kalau lo tertarik belajar bikin logo, ikutan kelas logo gue aja.
+Di kelas ini, lo belajar bikin logo mulai dari dasar sampai tahap ikut kontes di 99designs.
+Nggak cuma materi bikin logonya, tapi juga belajar branding: mulai dari bikin portofolio, nentuin harga, sampai copywriting.
+Ada juga grup Telegram dan live rutin buat bedah logo, jadi lo bisa sharing dan konsultasi bareng member lain.
+Mumpung lagi promo, klik link ya buat join.
+
+SCRIPT 3 (Angle: No Basic Needed)
+Nggak punya basic design, emang bisa jago bikin logo?
+Bisa banget. Gue buktinya. Gue nggak punya basic design sama sekali, tapi bisa ngasilin ribuan dollar cuma dari bikin logo.
+Caranya gimana? Semuanya gue bedah di Kelas Design Logo ini.
+Gue bikin materinya dari dasar banget, cocok buat lo yang mau belajar dari nol dan nggak punya basic design. Gue sampaikan dengan bahasa yang simpel dan gampang dipahami pemula.
+Ada 32 materi bikin logo lengkap, grup sharing di Telegram, konsultasi gratis, dan live rutin untuk Q&A dan bedah logo.
+Sampai cara bikin branding dan ikut kontes bareng di 99designs, semuanya ada di kelas ini.
+Benefit sebanyak ini, jangan ditunda lagi. Yuk join sekarang juga!`
+          },
+          {
+            label: "Ebook Romantisme (5 Angle)",
+            text: `2. EBOOK "MENGHIDUPKAN ROMANTISME YANG MEMUDAR" (5 Angle)
+SCRIPT 1 (Angle: Pain Point Langsung)
+Nggak sedikit pasangan yang merasa setelah menikah, cinta justru semakin pudar, dan pernikahan rasanya semakin hambar.
+Dengan ebook "Menghidupkan Romantisme yang Memudar", kamu bisa menghidupkan kembali kehangatan rumah tangga kamu.
+Di dalamnya, kamu akan mendapatkan panduan Islami tentang memahami kembali tujuan pernikahan dalam Islam, menghidupkan romantisme, menciptakan keluarga bahagia, dan masih banyak materi lainnya.
+Yuk, hidupkan lagi romantisme bersama pasanganmu lewat ebook ini! Pesan sekarang, klik link di bawah ini!
+
+SCRIPT 2 (Angle: Edukasi Islami)
+Tahukah kamu, dalam Islam, menjaga romantisme dalam pernikahan bukan hanya soal cinta, tapi juga bagian dari ibadah?
+Sayangnya, banyak pasangan yang bingung bagaimana caranya menjaga cinta tetap hangat setelah menikah.
+Lewat ebook "Menghidupkan Romantisme yang Memudar" ini, kamu mendapatkan panduan Islami untuk menciptakan keluarga bahagia. Mulai dari cara membangun kembali romantisme, cara menyelesaikan konflik, dan masih banyak materi lainnya.
+Jangan biarkan hubunganmu jadi dingin. Pesan ebooknya sekarang, dan buat rumah tanggamu hangat kembali.
+
+SCRIPT 3 (Angle: Testimoni Personal)
+Dulu aku pikir pernikahanku sudah nggak ada harapan lagi. Rasanya kayak tinggal serumah dengan orang asing.
+Tapi setelah baca ebook "Menghidupkan Romantisme yang Memudar", semuanya berubah. Ada banyak insight Islami yang nggak pernah aku sangka sebelumnya. Mulai dari cara menciptakan keluarga bahagia, belajar mengelola emosi supaya komunikasi lebih terbuka, menyelesaikan konflik rumah tangga dengan bijak, dan banyak materi lainnya.
+Sekarang, alhamdulillah, rumahku lebih hidup dan terasa lebih hangat.
+Kalau kamu juga merasa hubunganmu mulai dingin, aku rekomendasiin banget ebook ini. Klik link di bawah untuk dapat ebooknya.
+
+SCRIPT 4 (Angle: Myth Busting)
+Banyak yang bilang, romantisme setelah menikah pasti memudar. Padahal, itu nggak sepenuhnya benar!
+Lewat ebook "Menghidupkan Romantisme yang Memudar" karya dr. Arifin Badres, kamu akan belajar memahami psikologi pasangan dalam pernikahan, membangun keluarga bahagia dengan nilai Islami, dan memperkuat pendidikan emosional supaya setiap konflik bisa diselesaikan dengan bijak.
+Romantisme nggak harus padam seiring waktu. Pesan ebooknya sekarang, dan jadikan rumah tanggamu selalu hangat!
+
+SCRIPT 5 (Angle: Urgensi Emosional)
+Berapa lama lagi kamu mau membiarkan pernikahanmu terasa hambar?
+Setiap hari, tanpa disadari, jarak antara kamu dan pasangan mungkin semakin jauh.
+Ebook "Menghidupkan Romantisme yang Memudar" ini ada untuk membantumu dengan pendekatan Islami yang lembut. Isinya panduan memahami tujuan pernikahan dalam Islam, memperkuat pendidikan emosional untuk komunikasi yang lebih hangat, menyelesaikan konflik tanpa menyakiti perasaan, dan masih banyak lainnya.
+Pesan ebooknya sekarang, dan jangan biarkan pernikahanmu hambar!`
+          }
+        ]
+      },
+      {
+        id: 8,
+        title: "Adcopy — Selaras Hijab",
+        subtitle: "5 angle iklan: Value, Eksklusif, Lokasi, Kemudahan, Cerita",
+        category: "Ads & Landing Page",
+        preview: "1. Value (Tujuan: Penjualan) Hijab Voal Cuma Rp 99 ribu sudah dapet Tiga hijab Adem dan Bisa Rapi Tanpa Setrika!...",
+        tabs: [
+          {
+            label: "5 Angle Selaras Hijab",
+            text: `1. Value (Tujuan: Penjualan)
+Hijab Voal Cuma Rp 99 ribu sudah dapet Tiga hijab Adem dan Bisa Rapi Tanpa Setrika!
+Dengan bahan voal yang gampang rapi tanpa harus setrika, ini pilihan yang tepat buat menemani harimu yang super sibuk!
+Kamu Dapat:
+👉 Bahan voal yang adem
+👉 Tepi jahit halus, tidak gampang berantakan
+👉 Ukuran 110 x 110 cm
+👉 12 pilihan warna netral dan pastel
+Jangan lewatkan Penawaran Ini:
+✅ Hanya 99 ribu Dapat 3 pcs
+✅ Beli 6 pcs Gratis Ciput Ninja
+✅ Bisa Bayar di Rumah (COD)
+Order Klik Link [link]
+
+2. Eksklusif (Tujuan: Penjualan)
+Rp 129ribu untuk Hijab? Worth Nggak?
+Jelas Worth, ini karena dibuat dari voal premium dengan jahit tangan di bagian tepi, hasilnya super rapih dan pas dipakai langsung nemplok di kepala, PLUS Adem banget!
+👉 Voal premium, lebih jatuh dan mewah
+👉 Nggak gampang bolong karena jarum pentul
+👉 Awet, bisa dipakai sampai 5 tahun lebih
+👉 Satu paket warna hanya produksi sekali
+Sebelum Kehabisan:
+✅ Pilih warna favoritmu sekarang (Warna Dusty Pink dan Sage hanya stok 99 pcs)
+✅ Stok yang habis tidak ada restock
+✅ Bisa Bayar di Rumah (COD)
+Amankan Warnamu, Klik Link [link]
+
+3. Lokasi (Tujuan: Kunjungan ke Toko)
+Susah Milih Hijab dari Foto? Datang Aja Langsung!
+Pegang bahannya, coba warnanya, baru beli!
+Di Toko Kamu Bisa:
+👉 Pegang dan rasakan langsung bahannya
+👉 Coba warna di depan cermin
+👉 Tanya langsung ke tim kami
+👉 Bawa pulang hari itu juga
+Kunjungi Kami:
+📍 Selaras Hijab, [alamat/area]
+🕒 Buka [hari] pukul [jam]-[jam]
+Klik tombol di bawah untuk Lihat Lokasi [link]
+
+4. Kemudahan (Tujuan: Penjualan via WhatsApp)
+Cukup WA kami, hijab kamu sampai depan rumah!
+Tinggal kirim 3 hal ini, pesananmu Langsung Kami Proses!
+Caranya:
+1️⃣ Chat ke [nomor WA]
+2️⃣ Kirim format: Nama, Warna, Jumlah
+3️⃣ Transfer, lalu pesanan dikirim
+Kenapa Order Lewat WA:
+✅ Harga mulai Rp 59 ribu saja
+✅ Bisa konsultasi warna dan bahan dulu
+✅ Tim Customer Service ramah dan siap bantu kamu
+✅ Fast Respon, dibalas kurang dari 10 menit
+Klik Link, Langsung Chat Kita [link WA]
+
+5. Cerita (Tujuan: Awareness)
+Kerja baru sampai jam 12, kerudung udah bau apek dan gatal di kepala?
+Kalo kamu pake hijab Selaras, nggak mungkin gitu dong.
+Hijabnya super adem, dan bisa tetep stay wangi seharian!
+Nggak usah galau mikirin hijab bau lagi, jadi fokus kerja aja!
+Yuk kenalan dulu sama hijabnya
+👉 Link di bio`
+          }
+        ]
+      },
+      {
+        id: 9,
+        title: "Script Threads — Jastip Baju Kurung Malaysia",
+        subtitle: "8 utas Threads dengan angle price breakdown transparan",
+        category: "Sosmed & Threads",
+        preview: 'ANGLE 2: "Budget 500rb - 2jt Buat Baju Kurung Raya? Ini yang Bisa Lo Dapet" THREAD 1/8...',
+        tabs: [
+          {
+            label: "Thread 1–8",
+            text: `ANGLE 2: "Budget 500rb - 2jt Buat Baju Kurung Raya? Ini yang Bisa Lo Dapet"
+THREAD 1/8
+"Mbak, aku cuman punya budget sekitar 1 juta. Bisa dapet baju kurung yang bagus ngga?"
+jawabannya adalah BISA BANGET!
+Makanya aku mau breakdown: budget 500rb - 2jt, kalian bisa dapet apa aja dari jastip aku.
+
+THREAD 2/8
+Budget 500rb - 700rb:
+Bisa dapet baju kurung casual-semi formal dari brand lokal Malaysia yang kualitasnya udah oke banget.
+Bahan: Katun, chiffon, atau crepe
+Cocok buat: Kondangan, gathering keluarga
+
+THREAD 3/8
+Budget 800rb - 1,2jt:
+Masuk ke range mid-premium. Ini sweet spot-nya menurut aku.
+Brand: Poplook, Bayu Somerset (line tertentu)
+Detail: Lebih rapi, cutting lebih bagus, bahan lebih premium
+Cocok buat: Lebaran, acara formal
+
+THREAD 4/8
+Budget 1,3jt - 2jt:
+Premium range. Buat yang mau invest baju yang bisa dipake bertahun-tahun.
+Brand: Bayu Somerset premium line, atau hidden gem designer Malaysia
+Quality: Fabric mewah (silk blend, jacquard), detail handwork, cutting impeccable
+Cocok buat: Lebaran, wedding, atau acara special
+
+THREAD 5/8
+Yang bikin jastip aku beda:
+Aku ga cuma asal jastip brand terkenal aja. Aku kurasi juga hidden gems - brand lokal Malaysia yang kualitasnya setara tapi harganya lebih reasonable.
+Jadi kalian bisa dapet value for money tapi kualitasnya tetep oke pol.
+
+THREAD 6/8
+Testimoni customer aku pernah bilang:
+"Kak, aku suka banget karena ada hidden gem yang beda dari jastip lain. Jadi baju ku ga pasaran."
+Nah ini yang aku mau kasih ke kalian semua.
+
+THREAD 7/8
+Trip aku 25 Feb - 2 Maret.
+Sistem: DP dulu, pelunasan pas kirim (jadi kalian bisa mikir dulu sebelum fully commit).
+Nanti aku live shop di IG story buat tunjukin barang actual.
+
+THREAD 8/8
+Deadline pre-order: 18 Februari
+Join grup WA buat liat katalog per price range. Link di bio.
+Whatever your budget, ada yang cocok buat kalian`
+          }
+        ]
+      },
+      {
+        id: 10,
+        title: "Copywriting Guide for Brand — Bakso Frozen",
+        subtitle: "Panduan lengkap USP, 10 angle copywriting, sampai framework",
+        category: "Branding & Marketplace",
+        preview: "PANDUAN LENGKAP COPYWRITING BAKSO FROZEN — Dari USP sampai Storytelling. Profil Produk: Bakso Frozen Homemade...",
+        tabs: [
+          {
+            label: "Panduan Copywriting",
+            text: `PANDUAN LENGKAP COPYWRITING BAKSO FROZEN — Dari USP sampai Storytelling
+• Profil Produk: Bakso Frozen Homemade (1 bakso sedang + 3 bakso halus + kaldu lengkap), Harga: 10.000 - 25.000, Varian: Original • Telur • Urat • Keju • Mercon • Gunung
+• 10 Angle Copywriting: 1. Health/Wellness 2. Diet/Fitness 3. Convenience 4. Budget/Value 5. Premium/Quality 6. Emotional/Nostalgia 7. FOMO/Trending 8. Educational 9. Problem-Solution 10. Gifting/Occasion
+• Contoh Angle 1 (Health/Wellness):
+Sering kembung habis makan bakso?
+Itu karena kebanyakan bakso pake tepung gluten tinggi yang susah dicerna. Gluten bikin perut begah & metabolisme lambat.
+Solusinya: Bakso Gluten-Free kita!
+✅ Tanpa gluten - aman buat pencernaan
+✅ Homemade - no MSG, no pengawet
+• Contoh Angle 2 (Diet/Fitness):
+Lagi cutting tapi pengen cheat meal?
+Bakso kita bisa jadi "legal cheat meal" makan bakso tanpa merasa guilty!
+💪 High Protein (25g) - maintain muscle
+🔥 Low Cal (150-200 kkal) - tetep defisit
+🚫 Gluten-free - no bloating
+📦 Porsi terkontrol - gampang track makro
+• Contoh Angle 3 (Convenience):
+Pulang kerja jam 8 malem, masak? Capek.
+Pesen ojol? Mahal + unhealthy.
+SOLUSI: Bakso Frozen Homemade ✨
+⏱ Masak cuma 10 menit (tinggal rebus)
+🏠 Homemade quality (bukan instant)
+💰 10-25rb aja (lebih murah dari ojol)
+🍜 Lengkap: bakso + kaldu + porsi pas
+• Contoh Angle 4 (Budget/Value):
+HITUNG-HITUNGAN: Makan bakso, mending mana?
+Bakso warteg: 15rb (3-4 bakso kecil + mie)
+Bakso kita: 10-15rb (1 bakso sedang + 3 halus + kaldu)
+• Contoh Angle 5 (Premium/Quality):
+Bedanya bakso 5rb vs bakso kita?
+Bakso pasaran: 70% tepung + 30% daging. Bakso kita: 80% daging sapi pilihan.
+• Contoh Angle 6-10: Quick Reference, Platform-Specific Strategy (Instagram, TikTok, WhatsApp, Threads), Storytelling Framework (Founder, Customer, Product Story), Content Calendar 1 Minggu, Copywriting Formula Cheatsheet (PAS, AIDA, BAB, 4U), Tracking & Metrics, DO's & DON'Ts, Action Plan.`
+          }
+        ]
+      }
+    ];
+
+    // ---------- DOM ELEMENTS ----------
+    const portfolioGrid = document.getElementById('portfolioGrid');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const modal = document.getElementById('portfolioModal');
+    const modalCategory = document.getElementById('modalCategory');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalTabs = document.getElementById('modalTabs');
+    const modalRawText = document.getElementById('modalRawText');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const copyModalBtn = document.getElementById('copyModalBtn');
+    const toast = document.getElementById('toast');
+
+    let currentModalCopyText = '';
+
+    // ---------- HELPER: TOAST & SAFE COPY ----------
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2400);
+    }
+
+    function copyTextToClipboard(text, successMsg) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast(successMsg || 'Teks berhasil disalin!');
+      } catch (e) {
+        showToast('Gagal menyalin, silakan salin manual.');
+      }
+    }
+
+    // ---------- RENDER PORTFOLIO CARDS ----------
+    function renderPortfolios(filter = 'Semua') {
+      const list = filter === 'Semua'
+        ? portfolios
+        : portfolios.filter(item => item.category === filter);
+
+      portfolioGrid.innerHTML = '';
+
+      list.forEach(item => {
+        const card = document.createElement('article');
+        card.className = 'group rounded-3xl bg-cream-card border border-maroon/10 p-6 shadow-sm hover:shadow-md hover:border-maroon/40 transition-all flex flex-col justify-between cursor-pointer';
+        card.setAttribute('tabindex', '0');
+        card.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full bg-maroon-soft text-maroon text-[11px] font-bold">${item.category}</span>
+              <span class="text-xs font-semibold text-muted">#${String(item.id).padStart(2, '0')}</span>
+            </div>
+            <h3 class="text-lg font-bold text-charcoal group-hover:text-maroon transition-colors leading-snug mb-1.5">${item.title}</h3>
+            <p class="text-xs text-muted mb-4">${item.subtitle}</p>
+            <div class="p-3.5 rounded-2xl bg-cream border border-maroon/10 mb-5">
+              <p class="text-xs text-charcoal/90 leading-relaxed line-clamp-3">${item.preview}</p>
+            </div>
+          </div>
+          <div class="flex items-center justify-between pt-2 border-t border-maroon/10">
+            <span class="text-xs font-medium text-muted">${item.tabs.length > 1 ? item.tabs.length + ' tab isi' : '1 dokumen'}</span>
+            <span class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-maroon group-hover:translate-x-0.5 transition-transform">
+              Baca Copy Asli →
+            </span>
+          </div>
+        `;
+        card.addEventListener('click', () => openPortfolioModal(item));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openPortfolioModal(item);
+          }
+        });
+        portfolioGrid.appendChild(card);
+      });
+    }
+
+    // ---------- MODAL LOGIC ----------
+    function openPortfolioModal(item) {
+      modalCategory.textContent = item.category;
+      modalTitle.textContent = item.title;
+
+      // Setup tabs if multiple
+      modalTabs.innerHTML = '';
+      if (item.tabs.length > 1) {
+        modalTabs.classList.remove('hidden');
+        item.tabs.forEach((tab, idx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.textContent = tab.label;
+          btn.className = idx === 0
+            ? 'px-3.5 py-1.5 rounded-full text-xs font-semibold bg-maroon text-cream shadow-sm transition-all'
+            : 'px-3.5 py-1.5 rounded-full text-xs font-semibold bg-cream-card text-charcoal border border-maroon/15 hover:border-maroon transition-all';
+
+          btn.addEventListener('click', () => {
+            Array.from(modalTabs.children).forEach(b => {
+              b.className = 'px-3.5 py-1.5 rounded-full text-xs font-semibold bg-cream-card text-charcoal border border-maroon/15 hover:border-maroon transition-all';
+            });
+            btn.className = 'px-3.5 py-1.5 rounded-full text-xs font-semibold bg-maroon text-cream shadow-sm transition-all';
+            modalRawText.textContent = tab.text;
+            currentModalCopyText = tab.text;
+          });
+          modalTabs.appendChild(btn);
+        });
+      } else {
+        modalTabs.classList.add('hidden');
+      }
+
+      // Default to first tab verbatim text
+      modalRawText.textContent = item.tabs[0].text;
+      currentModalCopyText = item.tabs[0].text;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closePortfolioModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    closeModalBtn.addEventListener('click', closePortfolioModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closePortfolioModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+        closePortfolioModal();
+      }
+    });
+    copyModalBtn.addEventListener('click', () => {
+      copyTextToClipboard(currentModalCopyText, 'Copy asli berhasil disalin!');
+    });
+
+    // ---------- FILTER BUTTONS ----------
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.className = 'filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-cream-card text-charcoal border border-maroon/15 hover:border-maroon transition-all';
+        });
+        btn.className = 'filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-maroon text-cream shadow-sm transition-all';
+        renderPortfolios(btn.dataset.filter);
+      });
+    });
+
+    // ---------- MOBILE MENU ----------
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      menuIconOpen.classList.toggle('hidden', !isHidden);
+      menuIconClose.classList.toggle('hidden', isHidden);
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIconOpen.classList.remove('hidden');
+        menuIconClose.classList.add('hidden');
+      });
+    });
+
+    // ---------- QUICK BRIEF GENERATOR & SERVICE PRESELECT ----------
+    const briefName = document.getElementById('briefName');
+    const briefStyle = document.getElementById('briefStyle');
+    const briefService = document.getElementById('briefService');
+    const briefDetail = document.getElementById('briefDetail');
+    const briefPreview = document.getElementById('briefPreview');
+    const copyBriefBtn = document.getElementById('copyBriefBtn');
+    const sendWaBtn = document.getElementById('sendWaBtn');
+
+    function updateBrief() {
+      const name = briefName.value.trim() || '[Nama/Brand]';
+      const style = briefStyle.value;
+      const service = briefService.value;
+      const detail = briefDetail.value.trim() || '[ceritain singkat produk & targetmu di sini]';
+
+      const msg = `Halo kak Yuhanidz (yuhacopyi), aku dari ${name}.
+
+Mau tanya & diskusi soal layanan:
+• Kebutuhan: ${service}
+• Gaya copy: ${style}
+• Gambaran singkat: ${detail}
+
+Boleh info estimasi pengerjaannya? Terima kasih!`;
+
+      briefPreview.textContent = msg;
+      sendWaBtn.href = `https://wa.me/6285175093997?text=${encodeURIComponent(msg)}`;
+    }
+
+    [briefName, briefStyle, briefService, briefDetail].forEach(el => {
+      el.addEventListener('input', updateBrief);
+      el.addEventListener('change', updateBrief);
+    });
+
+    document.querySelectorAll('.service-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const svc = btn.dataset.service;
+        briefService.value = svc;
+        updateBrief();
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        showToast('Layanan terpilih di form Quick Brief!');
+      });
+    });
+
+    copyBriefBtn.addEventListener('click', () => {
+      copyTextToClipboard(briefPreview.textContent, 'Draf brief berhasil disalin!');
+    });
+
+    // ---------- INIT ----------
+    document.getElementById('yearNow').textContent = new Date().getFullYear();
+    renderPortfolios('Semua');
+    updateBrief();
+  </script>
+</body>
+</html>
